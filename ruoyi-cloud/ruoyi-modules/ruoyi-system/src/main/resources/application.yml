@@ -1,0 +1,7 @@
+# 本地补充配置：仅用于 MyBatis-Plus（Nacos 里的通用配置是给原生 MyBatis 的）
+# mybatis-plus 不认 mybatis.typeAliasesPackage 这种 key，需要单独声明
+mybatis-plus:
+  type-aliases-package: com.ruoyi.system
+  mapper-locations: classpath*:mapper/**/*.xml
+  configuration:
+    map-underscore-to-camel-case: true
