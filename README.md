@@ -37,7 +37,7 @@ ruoyi-api / ruoyi-common  API 契约与公共组件
 3. 依次启动 `ruoyi-gateway` → `ruoyi-auth` → `ruoyi-modules-system`
 4. `cd ui/RuoYi-Cloud-Vue3 && npm install && npm run dev`，经网关 8080 访问
 
-## 值得抄进简历的四个点
+## 可在简历中体现的技术要点
 
 - `@DataScope` 数据权限：切面 + 角色部门范围，SQL 拼 `dept_id in (...)`，是最好的 AOP 教学样本
 - 代码生成器：读 `information_schema` → Velocity 模板 → 直接产出前后端 CRUD

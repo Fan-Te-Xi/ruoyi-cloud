@@ -1,0 +1,19 @@
+# IDE
+.idea/
+.run/
+*.iml
+*.iws
+*.ipr
+
+# Build / logs
+target/
+logs/
+*.log
+
+# Frontend deps / build
+node_modules/
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
